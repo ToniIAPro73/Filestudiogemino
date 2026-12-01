@@ -102,7 +102,7 @@ Backend Services
 
 ## 3. Production Database Contract
 
-DATABASE_PROVIDER=None
+DATABASE_PROVIDER=PostgreSQL (apps/api, pg)
 DATABASE_SCOPE=production
 LOCAL_DATABASE_SCOPE=production
 
@@ -113,10 +113,11 @@ local or alternate database unless Toni explicitly requests it.
 
 ## 4. Database Migration Contract
 
-MIGRATION_SYSTEM=None
-MIGRATION_STRATEGY=NONE
-MIGRATION_DIRECTORY=NONE
-MIGRATION_RUNNER=NONE
+MIGRATION_SYSTEM=SQL files applied by apps/api/src/db/migrate.ts
+MIGRATION_STRATEGY=FORWARD_ONLY_SQL
+MIGRATION_DIRECTORY=./apps/api/src/db/migrations
+MIGRATION_GATE_ADOPTED=false
+MIGRATION_RUNNER=apps/api/src/db/migrate.ts
 
 All schema migrations apply strictly against the designated production database.
 Destructive drops or resets are strictly prohibited without authorization.
