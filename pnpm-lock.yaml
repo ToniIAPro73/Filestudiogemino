@@ -14,8 +14,8 @@ importers:
   .:
     dependencies:
       '@anclora/design-system':
-        specifier: github:ToniIAPro73/anclora-design-system#4be18bd1cc632ceefae258b0462500b65f6ab32b
-        version: https://codeload.github.com/ToniIAPro73/anclora-design-system/tar.gz/4be18bd1cc632ceefae258b0462500b65f6ab32b
+        specifier: github:ToniIAPro73/anclora-design-system#v1.0.0
+        version: https://codeload.github.com/ToniIAPro73/anclora-design-system/tar.gz/215bdbec902914553ea5e4b63cc4808835cef6bf
       '@base-ui/react':
         specifier: ^1.5.0
         version: 1.7.0(@types/react@19.2.18)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
@@ -343,9 +343,9 @@ packages:
     resolution: {integrity: sha512-UrcABB+4bUrFABwbluTIBErXwvbsU/V7TZWfmbgJfbkwiBuziS9gxdODUyuiecfdGQ85jglMW6juS3+z5TsKLw==}
     engines: {node: '>=10'}
 
-  '@anclora/design-system@https://codeload.github.com/ToniIAPro73/anclora-design-system/tar.gz/4be18bd1cc632ceefae258b0462500b65f6ab32b':
-    resolution: {tarball: https://codeload.github.com/ToniIAPro73/anclora-design-system/tar.gz/4be18bd1cc632ceefae258b0462500b65f6ab32b}
-    version: 0.14.0
+  '@anclora/design-system@https://codeload.github.com/ToniIAPro73/anclora-design-system/tar.gz/215bdbec902914553ea5e4b63cc4808835cef6bf':
+    resolution: {tarball: https://codeload.github.com/ToniIAPro73/anclora-design-system/tar.gz/215bdbec902914553ea5e4b63cc4808835cef6bf}
+    version: 1.0.0
 
   '@asamuzakjp/css-color@5.1.11':
     resolution: {integrity: sha512-KVw6qIiCTUQhByfTd78h2yD1/00waTmm9uy/R7Ck/ctUyAPj+AEDLkQIdJW0T8+qGgj3j5bpNKK7Q3G+LedJWg==}
@@ -4432,7 +4432,7 @@ snapshots:
 
   '@alloc/quick-lru@5.2.0': {}
 
-  '@anclora/design-system@https://codeload.github.com/ToniIAPro73/anclora-design-system/tar.gz/4be18bd1cc632ceefae258b0462500b65f6ab32b': {}
+  '@anclora/design-system@https://codeload.github.com/ToniIAPro73/anclora-design-system/tar.gz/215bdbec902914553ea5e4b63cc4808835cef6bf': {}
 
   '@asamuzakjp/css-color@5.1.11':
     dependencies:
